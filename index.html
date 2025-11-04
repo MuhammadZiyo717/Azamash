@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zamonaviy Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">MyPortfolio<span>.</span></div>
+    <nav class="nav">
+      <ul>
+        <li><a href="#hero">Bosh sahifa</a></li>
+        <li><a href="#about">Men haqimda</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle">🌙</button>
+  </header>
+
+  <section id="hero" class="hero">
+    <h1>Salom, men <span class="highlight">Jasur Dev</span></h1>
+    <p>Frontend Dasturchi va UI/UX Dizayner</p>
+    <button class="btn primary">Loyihalarimni ko‘rish</button>
+  </section>
+
+  <section id="about" class="about">
+    <h2>Men haqimda</h2>
+    <p>
+      Men 5 yillik tajribaga ega frontend dasturchiman. Zamonaviy veb texnologiyalar
+      — React, Vue, va Vanilla JS’da mukammal ishlayman.
+    </p>
+  </section>
+
+  <section id="portfolio" class="portfolio">
+    <h2>Portfolio</h2>
+    <div class="grid" id="project-list"></div>
+  </section>
+
+  <section id="blog" class="blog">
+    <h2>So‘nggi maqolalar</h2>
+    <div id="blog-list" class="blog-grid"></div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Aloqa</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Ismingiz" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <textarea id="message" placeholder="Xabar..." required></textarea>
+      <button type="submit" class="btn">Yuborish</button>
+    </form>
+    <div id="formMsg"></div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Jasur Dev. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
